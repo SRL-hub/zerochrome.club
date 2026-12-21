@@ -196,6 +196,18 @@
         --edge-pad: clamp(1.35rem, 6.5vw, 2.75rem);
       }
 
+      .stage {
+        height: 100dvh;
+        overflow: hidden;
+        grid-template-rows: auto minmax(clamp(120px, 28dvh, 320px), 1fr) auto;
+        gap: clamp(0.45rem, 1.2vh, 0.9rem);
+        padding:
+          max(0.75rem, env(safe-area-inset-top))
+          max(var(--edge-pad), env(safe-area-inset-right))
+          max(0.75rem, env(safe-area-inset-bottom))
+          max(var(--edge-pad), env(safe-area-inset-left));
+      }
+
       .logo-hole {
         grid-template-columns: minmax(0, 1fr) var(--hole-width) minmax(0, 1fr);
         gap: 0.35rem;
@@ -207,11 +219,16 @@
 
       .band-sub-top {
         font-size: clamp(0.94rem, 1.76vw, 1.2rem);
+        margin-top: 0.25rem;
       }
 
       .side-note {
         font-size: clamp(0.77rem, 2.04vw, 0.93rem);
         letter-spacing: 0.04em;
+      }
+
+      .band-bottom {
+        gap: clamp(0.28rem, 0.8vh, 0.5rem);
       }
 
       .craft-line {
@@ -220,10 +237,12 @@
 
       .prose-line {
         font-size: clamp(1.01rem, 1.89vw, 1.3rem);
+        line-height: 1.38;
       }
 
       .closing-line {
         font-size: clamp(0.99rem, 1.76vw, 1.24rem);
+        line-height: 1.35;
       }
     }
 

@@ -8,8 +8,8 @@
   <meta name="description" content="zero chrome lives in the bold. jewelry forged from rare, unyielding metals for the ones who outlast the shine. Crafted from Titanium, there are no plated surfaces, no fading imitations, and no second chances." />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
   <meta name="theme-color" content="#3a3a3a" />
-  <link rel="canonical" href="https://zerochrome.ro/" />
-  <link rel="alternate" hreflang="ro" href="https://zerochrome.ro/" />
+  <link rel="canonical" href="https://zerochrome.club/" />
+  <link rel="alternate" hreflang="ro" href="https://zerochrome.club/" />
 
   <link rel="icon" type="image/jpeg" href="zerochrom%20bg.jpg" />
   <link rel="apple-touch-icon" href="zerochrom%20bg.jpg" />
@@ -19,15 +19,15 @@
   <meta property="og:site_name" content="zero chrome" />
   <meta property="og:title" content="zero chrome" />
   <meta property="og:description" content="Jewelry forged from rare, unyielding Titanium. No plated surfaces, no fading imitations, no second chances." />
-  <meta property="og:url" content="https://zerochrome.ro/" />
+  <meta property="og:url" content="https://zerochrome.club/" />
 
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "JewelryStore",
     "name": "zero chrome",
-    "url": "https://zerochrome.ro/",
-    "logo": "https://zerochrome.ro/zerochrom%20bg.jpg",
+    "url": "https://zerochrome.club/",
+    "logo": "https://zerochrome.club/zerochrom%20bg.jpg",
     "description": "zero chrome lives in the bold. jewelry forged from rare, unyielding metals for the ones who outlast the shine. Crafted from Titanium, there are no plated surfaces, no fading imitations, and no second chances. Where ordinary jewelry wears down, these metals hold their color and edge like a permanent signature—silent, hypoallergenic, and built to survive everything you do. In a crowded room of polished replicas, zero chrome is the quiet certainty that what rests against your skin is as rare and unbreakable as you are.",
     "address": { "@type": "PostalAddress", "addressCountry": "RO" },
     "areaServed": { "@type": "Country", "name": "Romania" }
@@ -192,17 +192,37 @@
 
     @media (max-width: 900px), (orientation: portrait) {
       :root {
-        --hole-width: clamp(44px, 12vw, 96px);
+        --hole-width: clamp(32px, 8.5vw, 76px);
       }
 
       .logo-hole {
-        grid-template-columns: minmax(0, 1.35fr) var(--hole-width) minmax(0, 1fr);
+        grid-template-columns: minmax(0, 1fr) var(--hole-width) minmax(0, 1fr);
         gap: 0.45rem;
       }
 
+      .band-top {
+        font-size: clamp(1.01rem, 2.08vw, 1.37rem);
+      }
+
+      .band-sub-top {
+        font-size: clamp(0.94rem, 1.76vw, 1.2rem);
+      }
+
       .side-note {
-        font-size: clamp(0.7rem, 1.85vw, 0.84rem);
+        font-size: clamp(0.91rem, 2.4vw, 1.09rem);
         letter-spacing: 0.05em;
+      }
+
+      .craft-line {
+        font-size: clamp(0.94rem, 1.76vw, 1.22rem);
+      }
+
+      .prose-line {
+        font-size: clamp(1.01rem, 1.89vw, 1.3rem);
+      }
+
+      .closing-line {
+        font-size: clamp(0.99rem, 1.76vw, 1.24rem);
       }
     }
 

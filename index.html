@@ -129,7 +129,7 @@
       transition: grid-template-columns 520ms var(--ease), gap 520ms var(--ease);
     }
 
-    /* Always horizontal side rails with a steady, readable floor */
+    /* Always horizontal side rails with explicit, clean line breaks */
     .side-note {
       font-size: clamp(0.76rem, 1.1vw, 0.92rem);
       line-height: 1.45;
@@ -138,8 +138,12 @@
       letter-spacing: clamp(0.06em, 0.14vw, 0.14em);
       text-transform: uppercase;
       writing-mode: horizontal-tb;
-      max-width: 28ch;
       transition: letter-spacing 520ms var(--ease);
+    }
+
+    .side-note span {
+      display: block;
+      white-space: nowrap;
     }
 
     .side-left {
@@ -191,10 +195,14 @@
         --hole-width: clamp(44px, 12vw, 96px);
       }
 
+      .logo-hole {
+        grid-template-columns: minmax(0, 1.35fr) var(--hole-width) minmax(0, 1fr);
+        gap: 0.45rem;
+      }
+
       .side-note {
-        font-size: clamp(0.72rem, 1.9vw, 0.84rem);
+        font-size: clamp(0.7rem, 1.85vw, 0.84rem);
         letter-spacing: 0.05em;
-        max-width: 24ch;
       }
     }
 
@@ -218,9 +226,15 @@
     </header>
 
     <section class="logo-hole" aria-label="zero chrome">
-      <p class="side-note side-left">no plated surfaces &bull; no fading imitations</p>
+      <p class="side-note side-left">
+        <span>no plated surfaces</span>
+        <span>no imitations</span>
+      </p>
       <div class="hole-spacer" aria-hidden="true"></div>
-      <p class="side-note side-right">no second chances &bull; hypoallergenic</p>
+      <p class="side-note side-right">
+        <span>no second chances</span>
+        <span>hypoallergenic</span>
+      </p>
     </section>
 
     <footer class="band band-bottom">
